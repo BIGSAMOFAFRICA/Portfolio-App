@@ -51,7 +51,7 @@ function myMenuFunction(){
 
 
  var typingEffect = new Typed(".typedText",{
-    strings : ["Web Designer","Mern Stack Developer","Web Developer","Copy Writer"],
+    strings : ["Web Designer","Mern Stack Developer","Web Developer","React native Developer"],
     loop : true,
     typeSpeed : 100, 
     backSpeed : 80,
